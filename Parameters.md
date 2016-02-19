@@ -37,7 +37,7 @@
 * `physics.pf					: None`, `None` | `EtDecrease` | `Frequency`, model of Poole-Frenkel effect
 * `physics.tat					: False`, `True` | `False`, TAT and TATB tunneling current
 
-## for debug
+## for debugging
 * `debug.trap.occupy			: 0`, range [-1, 1], trap occupation state, positive value for hole occupation, negative electron
 * `debug.trap.cell				: Center`, `Center` | `Side` | `All`, occupied cells
 * `debug.lateral.tunnel		    : True`, `True` | `False`, the non-orthogonal tunneling near the gate
@@ -83,7 +83,7 @@
 * `sc.block.grid				: 50`, number of grids of blocking oxide
 * `sc.block.material			: Al2O3`, a material in the material set
 
-## paramters for triple cell (tc) structure
+## paramters for triple cells (tc) structure
 ### parameters for sentaurus solving
 * `tc.structure			      	: Planar`, DoubleGate | Planar, the structure in triple cells
 * `tc.junction					: False`, True | False, junction between adjacent cells
