@@ -46,9 +46,8 @@
 * `debug.clear.carrier			: True`, `True` | `False`, clear free carriers when changing gate voltage
 * `debug.read.trapped			: False`, `True` | `False`, read trapped electron/hole distribution at the start of the simulation
 * `debug.substrate.method		: Solve`, `Solve` | `Read`, solve or read the substrate potential and fermi energy, especially for single cell
-        
-    * The simulation of retention after programming has not been implemented yet.
 
+    * The simulation of retention after programming has not been implemented yet.
 * `debug.rAfterP				: False`, `True` | `False`, rentention after program
 * `debug.rEndTime				: 1e6`, retention end time after program
 
