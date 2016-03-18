@@ -16,15 +16,15 @@
 * `time.start					: 1e-15`, in [s]
 * `time.end				     	: 1`, in [s]
 * `time.stepPerDecade			: 10`, steps per decade in log scale
-* `time.stepMax				    : 0`, in [s], the maximal time step
-* `step.write.data				: 0`, interval steps for writing data
+* `time.stepMax				    : 0`, in [s], the maximal time step, 0 for no time step limit
+* `step.write.data				: 0`, interval steps for writing data, 0 for each step 
 
 ## substrate, traps information
 * `subs.radius					: 0`, in [nm], the radius of the channel
 * `subs.type					: P`, `N` | `P`, substrate type
 * `subs.doping					: 1e17`, in [cm^-3]
-* `trap.eDensity				: 6e19`, in [cm^-3]
-* `trap.hDensity				: 6e19`, in [cm^-3]
+* `trap.eDensity				: 6e19`, in [cm^-3], use amphoretic trap now
+* `trap.hDensity				: 6e19`, in [cm^-3], use amphoretic trap now
 * `trap.density				    : 6e19`, in [cm^-3], trap density for amphoretic trap
 * `trap.distribution			: Uniform`, `Uniform` | `2D`, trap distribution information
 
