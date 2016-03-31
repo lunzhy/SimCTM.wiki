@@ -169,7 +169,7 @@
 ### Si3N4
 * `material					    : Si3N4`
 * `bandgap						: 5.0                   `, in [eV]
-* `dielectricConstant			: 7.5
+* `dielectricConstant			: 7.5`
 * `highFrequencyDielConst		: 4.0                   `, high-frequency/dynamic relative dielectric constant
 * `electronAffinity			    : 1.9                   `, in [eV]
 * `eDOSMass					    : 0.42                  `, in [m0]
