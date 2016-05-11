@@ -6,7 +6,7 @@ Generate project folders and files.
 Clean the files in the project path except for the preserved files.
 
 * `pyt prepare prj_path`  
-Make all the folders in the project path need when running SimCTM.
+Make all the folders in the project path needed when running SimCTM.
 * `pyt structure prj_path`  
 Build structure using sentaurus.
 
